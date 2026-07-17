@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+}
+
+.main{
+    width: 100%;
+}
+.outer_header{
+    width: 100%;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.inner_header{
+    max-width: 1170px;
+    padding: 22px;
+    box-sizing: border-box;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header_right{
+    display: flex;
+    gap: 10px;
+}
+.outer_chat{
+    display: flex;
+    border-radius: 8px;
+    border-width: 1px;
+    padding-top: 10px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+    padding-left: 18px;
+    gap: 10px;
+    background: #FFFFFF;
+    border: 1px solid #27AE60;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+}
+
+.chatwithus{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: capitalize;
+    color: #27AE60;
+}
+
+.callus{
+    border-radius: 8px;
+    border-width: 1px;
+    padding-top: 10px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+    padding-left: 18px;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    border: 1px solid;
+    border-image-source: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+.outer_highlight{
+    width: 100%;
+    background-color: #F7FAFF;
+}
+.inner_highlight{
+    max-width: 1170px;
+    margin: auto;
+    padding: 50px 0px;
+}
+.highlight_heading h1{
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    color: #0A2134;
+}
+.highlight_heading p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #0A2134;
+    padding: 20px 0px;
+}
+
+.highlight_content{
+    display: flex;
+    padding: 10px 0px 30px 0px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.highlight{
+    flex-basis: 370px;
+    padding: 10px 35px 5px 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    display: flex;
+    gap: 15px;
+}
+.highlight_text h2{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 26px;
+    color: #0A2134;
+}
+.highlight_text p{
+    padding-top: 10px;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    color: #43505B;
+}
+.highlight_button{
+    text-align: center;
+}
+.highlight_button button{
+    border-radius: 8px;
+    border-width: 1px;
+    padding-top: 16px;
+    padding-right: 48px;
+    padding-bottom: 16px;
+    padding-left: 48px;
+    gap: 8px;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    border: 1px solid;
+    border-image-source: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    /* box-shadow: 0px 1px 2px 0px #1018280D; */
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    color: #FFFFFF;
+}
